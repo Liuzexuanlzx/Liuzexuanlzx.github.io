@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Zexuan Liu by email or GitHub.">
+  <meta name="theme-color" content="#030d1b">
+  <meta property="og:title" content="Contact | Zexuan Liu">
+  <meta property="og:description" content="Contact Zexuan Liu by email or GitHub.">
+  <meta property="og:type" content="website">
+  <title>Contact | Zexuan Liu</title>
+  <link rel="preload" href="assets/mythic-figure.png" as="image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23030d1b'/%3E%3Cpath d='M10 25c7-10 14-10 21 0s14 10 21 0M10 39c7-10 14-10 21 0s14 10 21 0' fill='none' stroke='%237ee8ff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="contact" class="contact_main">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <filter id="watercolor-edge" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.008 0.024" numOctaves="3" seed="17" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="54" xChannelSelector="R" yChannelSelector="G" result="displaced"/>
+      <feGaussianBlur in="displaced" stdDeviation="2.2"/>
+    </filter>
+  </svg>
+
+  <header class="site-header" data-header>
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="Zexuan Liu, home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44"><path d="M5 18c5-8 10-8 15 0s10 8 15 0M5 28c5-8 10-8 15 0s10 8 15 0"/></svg>
+        </span>
+        <span class="brand-copy"><strong>Zexuan Liu</strong><small>刘泽轩 / CS ’28</small></span>
+      </a>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation" data-nav>
+          <a class="nav-link" href="index.html"><span>01</span>Home</a>
+          <a class="nav-link" href="research.html"><span>02</span>Research</a>
+          <a class="nav-link" href="work.html"><span>03</span>Work</a>
+          <a class="nav-link" href="journey.html"><span>04</span>Journey</a>
+          <a class="nav-link" href="contact.html" aria-current="page"><span>05</span>Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="cv-link" href="assets/Zexuan_Liu_Resume.pdf" target="_blank" rel="noopener">
+          CV <span aria-hidden="true">↗</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" data-nav-toggle>
+          <span class="sr-only">Toggle navigation</span><i></i><i></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+
+  <div class="water-scene" aria-hidden="true">
+    <div class="wash wash-a"></div>
+    <div class="wash wash-b"></div>
+    <div class="wash wash-c"></div>
+    <div class="caustic caustic-a"></div>
+    <div class="caustic caustic-b"></div>
+    <div class="light-shaft shaft-a"></div>
+    <div class="light-shaft shaft-b"></div>
+    <canvas class="water-canvas" data-water-canvas></canvas>
+    <div class="water-grain"></div>
+  </div>
+  <div class="depth-meter" aria-hidden="true"><span>DEPTH</span><i></i><strong>120 M</strong></div>
+
+  <main id="main-content">
+
+    <section class="hero hero-contact">
+      
+      <div class="figure-wrap" data-figure aria-hidden="true">
+        <div class="figure-aura"></div>
+        <div class="figure-orbit orbit-a"></div>
+        <div class="figure-orbit orbit-b"></div>
+        <img class="figure-img" src="assets/mythic-figure.png" alt="" width="1100" height="2235" fetchpriority="high">
+        <div class="figure-veil"></div>
+        <div class="figure-caption"><span>FIG. 05</span><span>SIGNAL / CONTACT</span></div>
+      </div>
+
+      <div class="hero-inner contact-hero-inner">
+        <div class="contact-hero" data-reveal>
+          <div class="eyebrow"><span>05 / CONTACT</span><span>END OF CHAPTER 01</span></div>
+          <p class="hero-kicker">Have an interesting problem?</p>
+          <h1 class="page-title">Send a signal<br><span>into the deep.</span></h1>
+          <p class="hero-cn">如果你也关心机器如何理解空间，欢迎联系我。</p>
+          <p class="hero-lead">I’m always happy to connect around 3D vision, graphics, research, or an interesting project.</p>
+
+          <div class="contact-grid">
+            <a href="mailto:zexuanliu@link.cuhk.edu.cn"><span>EMAIL</span><strong>zexuanliu@link.cuhk.edu.cn</strong><i>↗</i></a>
+            <a href="https://github.com/LiuZexuanLzx" target="_blank" rel="noopener"><span>GITHUB</span><strong>github.com/LiuZexuanLzx</strong><i>↗</i></a>
+            <a href="assets/Zexuan_Liu_Resume.pdf" target="_blank" rel="noopener"><span>RÉSUMÉ</span><strong>Download PDF</strong><i>↗</i></a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-whisper" aria-hidden="true">THE CURRENT CONNECTS ALL THINGS</div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><span>ZL</span><p>© <b data-year>2026</b> Zexuan Liu · Built with GitHub Pages</p></div>
+    <p class="footer-credit">Mythic figure: <a href="https://commons.wikimedia.org/wiki/File:Statue_of_a_Victorious_Youth,_back_-_Getty_Museum_(77.AB.30).jpg" target="_blank" rel="noopener">Getty Open Content Program, CC0</a> · cropped and recolored.</p>
+  </footer>
+</body>
+</html>
